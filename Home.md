@@ -55,16 +55,9 @@ Methods:
 </tr>
 
 <tr>
-<td>uf</td>
-<td>uf<td>
-<td>returns uf</td>
-<td></td>
-</tr>
-
-<tr>
 <td>cep</td>
 <td>cep<td>
-<td>returns ceptd>
+<td>returns cep<td>
 <td></td>
 </tr>
 
@@ -72,7 +65,7 @@ Methods:
 <tr>
 <td>quantity</td>
 <td>integer<td>
-<td>returns quantity>
+<td>returns quantity</td>
 <td></td>
 </tr>
 
