@@ -26,39 +26,39 @@ Methods:
 <td>first</td>
 <td>json</td>
 <td>returns first address found</td>
-<td></td>
+
 </tr>
 <tr>
 <td>street</td>
 <td>string<td>
 <td>returns first address found</td>
-<td></td>
+
 </tr>
 <tr>
 <td>neightborhood</td>
 <td>string<td>
 <td>returns neightborhood</td>
-<td></td>
+
 </tr>
 <tr>
 <td>city</td>
 <td>city<td>
 <td>returns city</td>
-<td></td>
+
 </tr>
 
 <tr>
 <td>uf</td>
 <td>uf<td>
 <td>returns uf</td>
-<td></td>
+
 </tr>
 
 <tr>
 <td>cep</td>
 <td>cep<td>
 <td>returns cep<td>
-<td></td>
+
 </tr>
 
 
@@ -66,7 +66,7 @@ Methods:
 <td>quantity</td>
 <td>integer<td>
 <td>returns quantity</td>
-<td></td>
+
 </tr>
 
 </tbody>
