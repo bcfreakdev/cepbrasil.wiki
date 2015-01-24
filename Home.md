@@ -56,17 +56,16 @@ Methods:
 
 <tr>
 <td>cep</td>
-<td>cep<td>
-<td>returns cep<td>
+<td>string</td>
+<td>returns cep</td>
 
 </tr>
 
 
 <tr>
 <td>quantity</td>
-<td>integer<td>
+<td>integer</td>
 <td>returns quantity</td>
-
 </tr>
 
 </tbody>
