@@ -35,8 +35,8 @@ Methods:
 <td></td>
 </tr>
 <tr>
-<td>street</td>
-<td>neightborhood<td>
+<td>neightborhood</td>
+<td>string<td>
 <td>returns neightborhood</td>
 <td></td>
 </tr>
