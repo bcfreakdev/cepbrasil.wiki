@@ -1,6 +1,6 @@
 **Usage**:
 
-@cep = Cepbrasil.new(570000000)
+@cep = Cepbrasil.new(57000000)
 
 if !@cep.nil?
  ## do something
