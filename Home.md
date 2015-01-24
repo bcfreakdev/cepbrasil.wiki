@@ -64,7 +64,7 @@ else
 <tr>
 <td>quantity</td>
 <td>integer</td>
-<td>returns quantity</td>
+<td>returns quantity of addressess found</td>
 <td></td>
 </tr>
 
