@@ -41,14 +41,14 @@ else
 </tr>
 <tr>
 <td>city</td>
-<td>city</td>
+<td>string</td>
 <td>returns city</td>
 <td></td>
 </tr>
 
 <tr>
 <td>uf</td>
-<td>uf</td>
+<td>string</td>
 <td>returns uf</td>
 <td></td>
 </tr>
