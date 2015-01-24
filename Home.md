@@ -30,26 +30,26 @@ Methods:
 </tr>
 <tr>
 <td>street</td>
-<td>string<td>
+<td>string</td>
 <td>returns first address found</td>
 
 </tr>
 <tr>
 <td>neightborhood</td>
-<td>string<td>
+<td>string</td>
 <td>returns neightborhood</td>
 
 </tr>
 <tr>
 <td>city</td>
-<td>city<td>
+<td>city</td>
 <td>returns city</td>
 
 </tr>
 
 <tr>
 <td>uf</td>
-<td>uf<td>
+<td>uf</td>
 <td>returns uf</td>
 
 </tr>
