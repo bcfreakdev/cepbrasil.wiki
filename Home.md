@@ -12,7 +12,7 @@ else
 
 Methods:
 
-'<table>
+<table>
 <thead>
 <tr>
 <th>Method</th>
@@ -41,7 +41,7 @@ Methods:
 <td>Detailed technical documentation on Snowplow and its five sub-systems</td>
 </tr>
 </tbody>
-</table>'
+</table>
 
 * (JSON) first - returns first address found
 * (STRING) street - returns street 
