@@ -23,33 +23,58 @@ Methods:
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>first</td>
+<td>json</td>
+<td>returns first address found</td>
 <td></td>
 </tr>
 <tr>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a></td>
-<td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
+<td>street</td>
+<td>string<td>
+<td>returns first address found</td>
+<td></td>
 </tr>
 <tr>
-<td>Introducing Snowplow - why we built it and what it does</td>
-<td>About the open-source project, our community and how to contribute</td>
-<td>A step-by-step guide to running Snowplow</td>
-<td>Detailed technical documentation on Snowplow and its five sub-systems</td>
+<td>street</td>
+<td>neightborhood<td>
+<td>returns neightborhood</td>
+<td></td>
 </tr>
+<tr>
+<td>city</td>
+<td>city<td>
+<td>returns city</td>
+<td></td>
+</tr>
+
+<tr>
+<td>uf</td>
+<td>uf<td>
+<td>returns uf</td>
+<td></td>
+</tr>
+
+<tr>
+<td>uf</td>
+<td>uf<td>
+<td>returns uf</td>
+<td></td>
+</tr>
+
+<tr>
+<td>cep</td>
+<td>cep<td>
+<td>returns ceptd>
+<td></td>
+</tr>
+
+
+<tr>
+<td>quantity</td>
+<td>integer<td>
+<td>returns quantity>
+<td></td>
+</tr>
+
 </tbody>
 </table>
-
-* (JSON) first - returns first address found
-* (STRING) street - returns street 
-* (STRING) neightborhood - returns neightborhood
-* (STRING) city - returns city 
-* (STRING) uf - returns uf 
-* (INT) cep - returns cep
-* (INT) quantity - returns how many results was found
-
-
-
