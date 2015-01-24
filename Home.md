@@ -1,6 +1,4 @@
-Welcome to the cepbrasil wiki!
-
-Usage:
+**Usage**:
 
 @cep = Cepbrasil.new(570000000)
 
@@ -10,7 +8,7 @@ else
  ## not found
 
 
-Methods:
+**Methods**:
 
 <table>
 <thead>
