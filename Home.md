@@ -15,9 +15,9 @@ Methods:
 '<table>
 <thead>
 <tr>
-<th>About Snowplow</th>
-<th>Project &amp; Community</th>
-<th>Setup Guide</th>
+<th>Method</th>
+<th>Return type</th>
+<th>Description</th>
 <th>Technical Documentation</th>
 </tr>
 </thead>
