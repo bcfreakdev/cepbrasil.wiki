@@ -23,10 +23,10 @@ Methods:
 </thead>
 <tbody>
 <tr>
-<td><img src="/snowplow/snowplow/wiki/images/help.png"></td>
-<td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
-<td><img src="/snowplow/snowplow/wiki/images/tools.png"></td>
-<td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td><a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-overview">About Snowplow</a></td>
